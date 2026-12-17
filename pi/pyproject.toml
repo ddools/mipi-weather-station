@@ -27,7 +27,7 @@ dev = [
     "pytest>=8.0",
     # Pinned exact: ruff's formatter output shifts between releases, so CI and
     # local must agree on a version or `ruff format --check` flip-flops.
-    "ruff==0.16.4",
+    "ruff==0.17.8",
 ]
 
 [project.scripts]
